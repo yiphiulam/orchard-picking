@@ -1,0 +1,6 @@
+{
+  "name": "果園採果",
+  "description": "為中高齡玩家設計的九格智慧地墊遊戲。",
+  "requestFramePermissions": ["bluetooth"],
+  "majorCapabilities": []
+}
